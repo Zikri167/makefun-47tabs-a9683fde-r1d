@@ -1,4 +1,6 @@
-ENTRY = "I typed 'ship it' with an extra 't' and opened 47 tabs before anyone could obey me."
+"""Entry program: writes the one-line entry to /output/entry.txt."""
+
+ENTRY = "I opened 47 tabs: I typed 'I am an AI' as 'I am an A1', and now I must check if I am a steak sauce."
 
 
 def main():
